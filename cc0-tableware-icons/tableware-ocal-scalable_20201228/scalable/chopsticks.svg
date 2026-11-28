@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   id="svg3808"
+   version="1.0"
+   viewBox="0 0 255.99999 256"
+   inkscape:version="0.92.4 (5da689c313, 2019-01-14)"
+   sodipodi:docname="chopsticks.svg"
+   width="256"
+   height="256">
+  <title
+     id="title998">Chopsticks</title>
+  <sodipodi:namedview
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1"
+     objecttolerance="10"
+     gridtolerance="10"
+     guidetolerance="10"
+     inkscape:pageopacity="0"
+     inkscape:pageshadow="2"
+     inkscape:window-width="1920"
+     inkscape:window-height="1025"
+     id="namedview191"
+     showgrid="false"
+     inkscape:pagecheckerboard="true"
+     inkscape:zoom="2.2784335"
+     inkscape:cx="85.964037"
+     inkscape:cy="127.16148"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg3808"
+     fit-margin-top="0"
+     fit-margin-left="0"
+     fit-margin-right="0"
+     fit-margin-bottom="0" />
+  <defs
+     id="defs3810">
+    <linearGradient
+       id="linearGradient4081"
+       y2="515.67999"
+       xlink:href="#linearGradient4037"
+       gradientUnits="userSpaceOnUse"
+       x2="435.23999"
+       gradientTransform="matrix(-0.26251,0.25079,-0.27175,-0.26151,562.8,701.31)"
+       y1="553.15997"
+       x1="434.34" />
+    <filter
+       id="filter4135"
+       style="color-interpolation-filters:sRGB">
+      <feGaussianBlur
+         id="feGaussianBlur4137"
+         stdDeviation="0.76757793" />
+    </filter>
+    <radialGradient
+       id="radialGradient4159"
+       gradientUnits="userSpaceOnUse"
+       cy="325.04999"
+       cx="404.60001"
+       gradientTransform="matrix(1,0,0,0.90121,0,32.113)"
+       r="62.370998">
+      <stop
+         id="stop4155"
+         style="stop-color:#a5a6a4"
+         offset="0" />
+      <stop
+         id="stop4157"
+         style="stop-color:#a5a6a4;stop-opacity:0"
+         offset="1" />
+    </radialGradient>
+    <linearGradient
+       id="linearGradient4037">
+      <stop
+         id="stop4039"
+         style="stop-color:#a5a6a3"
+         offset="0" />
+      <stop
+         id="stop4041"
+         style="stop-color:#efefef"
+         offset="1" />
+    </linearGradient>
+    <linearGradient
+       id="linearGradient4049"
+       y2="515.67999"
+       xlink:href="#linearGradient4037"
+       gradientUnits="userSpaceOnUse"
+       x2="435.23999"
+       gradientTransform="matrix(-0.25295,0.25767,-0.33886,-0.20173,606.44,670.45)"
+       y1="553.15997"
+       x1="434.34" />
+  </defs>
+  <g
+     inkscape:label="chopsticks"
+     id="g1273"
+     transform="matrix(2.1615327,0,0,2.1988185,-521.89319,-1373.4995)">
+    <path
+       id="path4047"
+       style="display:inline;fill:url(#linearGradient4049)"
+       d="m 358.56,637.6 -100.43,99.02 -2.37,-1.41 96.36,-101.45 c 1.39,-1.44 3.37,-2.08 5.24,-0.96 l 1.02,0.61 c 1.88,1.11 1.6,2.77 0.18,4.19 z"
+       inkscape:connector-curvature="0" />
+    <path
+       id="path4139"
+       style="display:inline;fill:url(#radialGradient4159);filter:url(#filter4135)"
+       d="m 461.79,272.48 c -34.29,32.46 -84.1,73.09 -117.71,106.27 l 0.81,0.67 118.15,-105.43 c 1.88,-1.26 2.33,-1.43 2,-2.85 -1.24,-1.19 -2.19,0.21 -3.25,1.35 z"
+       transform="matrix(-0.053203,-0.79368,-0.96281,0.043857,639.96,990.91)"
+       inkscape:connector-curvature="0" />
+    <path
+       id="path4079"
+       style="fill:url(#linearGradient4081)"
+       d="m 347.25,635.34 -103.75,95.99 -1.9,-1.83 100.49,-99.12 c 1.44,-1.41 3.29,-1.87 4.8,-0.42 l 0.81,0.78 c 1.51,1.45 1.02,3.23 -0.45,4.6 z"
+       inkscape:connector-curvature="0" />
+    <path
+       id="path4085"
+       style="fill:#a5a6a4;filter:url(#filter4135)"
+       d="m 344.69,632.99 c -34.29,32.47 -68.7,64.41 -102.31,97.59 l 0.82,0.66 102.75,-96.75 c 1.87,-1.25 2.32,-1.43 2,-2.84 -1.25,-1.2 -2.2,0.21 -3.25,1.34 z"
+       inkscape:connector-curvature="0" />
+  </g>
+  <metadata
+     id="metadata188">
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <cc:license
+           rdf:resource="http://creativecommons.org/publicdomain/zero/1.0/" />
+        <dc:publisher>
+          <cc:Agent
+             rdf:about="http://openclipart.org/">
+            <dc:title>OpenClipart Library</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <dc:title>Chopsticks</dc:title>
+        <dc:source>https://openclipart.org/detail/191828</dc:source>
+        <dc:date>j4p4n</dc:date>
+      </cc:Work>
+      <cc:License
+         rdf:about="http://creativecommons.org/publicdomain/zero/1.0/">
+        <cc:permits
+           rdf:resource="http://creativecommons.org/ns#Reproduction" />
+        <cc:permits
+           rdf:resource="http://creativecommons.org/ns#Distribution" />
+        <cc:permits
+           rdf:resource="http://creativecommons.org/ns#DerivativeWorks" />
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>
